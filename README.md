@@ -90,7 +90,7 @@ App compañera de OpenPOS.
 <tr>
 <td width="50%" valign="top">
 
-### 🏛️ [OpenCU]((https://github.com/Josyrus/OpenCU)
+### 🏛️ [OpenCU](https://github.com/Josyrus/OpenCU)
 App para la comunidad de Ciudad Universitaria.
 
 <img src="https://img.shields.io/github/languages/top/josyrus/OpenCU?style=flat-square&color=41CD52&labelColor=1e1e1e"/>
@@ -116,7 +116,7 @@ Consulta las líneas registradas a tu CURP.
 ## ▣ Actividad en GitHub
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=josyrus&bg_color=1e1e1e&color=e6e6e6&line=41CD52&point=1793D1&area=true&area_color=41CD52&title_color=41CD52&hide_border=true"/>
+  <img width="100%" src="https://github-stats-extended.vercel.app/api?username=Josyrus&rank_icon=github&show_icons=true&include_all_commits=true&theme=dark"/>
 </div>
 
 ## ▣ Racha
