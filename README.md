@@ -64,23 +64,52 @@
 
 ## ▣ Mis repos preferidos
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<a href="https://github.com/josyrus/OpenPOS">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=josyrus&repo=OpenPOS&bg_color=1e1e1e&title_color=41CD52&icon_color=1793D1&text_color=e6e6e6&border_color=41CD52"/>
-</a>
-<a href="https://github.com/josyrus/OpenPOS-app">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=josyrus&repo=OpenPOS-app&bg_color=1e1e1e&title_color=41CD52&icon_color=1793D1&text_color=e6e6e6&border_color=41CD52"/>
-</a>
-<br/>
-<a href="https://github.com/josyrus/GacetaCU">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=josyrus&repo=GacetaCU&bg_color=1e1e1e&title_color=41CD52&icon_color=1793D1&text_color=e6e6e6&border_color=41CD52"/>
-</a>
-<a href="https://github.com/Josyrus/Verificador-de-lineas-registradas">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=josyrus&repo=Verificador-de-lineas-registradas&bg_color=1e1e1e&title_color=41CD52&icon_color=1793D1&text_color=e6e6e6&border_color=41CD52"/>
-</a>
+### 📦 [OpenPOS](https://github.com/josyrus/OpenPOS)
+Punto de venta en Qt6 / C++ / SQLite.
 
-</div>
+<img src="https://img.shields.io/github/languages/top/josyrus/OpenPOS?style=flat-square&color=41CD52&labelColor=1e1e1e"/>
+<img src="https://img.shields.io/github/stars/josyrus/OpenPOS?style=flat-square&color=1793D1&labelColor=1e1e1e"/>
+<img src="https://img.shields.io/github/last-commit/josyrus/OpenPOS?style=flat-square&color=41CD52&labelColor=1e1e1e"/>
+
+</td>
+<td width="50%" valign="top">
+
+### 📱 [OpenPOS-app](https://github.com/josyrus/OpenPOS-app)
+App compañera de OpenPOS.
+
+<img src="https://img.shields.io/github/languages/top/josyrus/OpenPOS-app?style=flat-square&color=41CD52&labelColor=1e1e1e"/>
+<img src="https://img.shields.io/github/stars/josyrus/OpenPOS-app?style=flat-square&color=1793D1&labelColor=1e1e1e"/>
+<img src="https://img.shields.io/github/last-commit/josyrus/OpenPOS-app?style=flat-square&color=41CD52&labelColor=1e1e1e"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🏛️ [OpenCU](hhttps://github.com/Josyrus/GacetaCU)
+App para la comunidad de Ciudad Universitaria.
+
+<img src="https://img.shields.io/github/languages/top/josyrus/OpenCU?style=flat-square&color=41CD52&labelColor=1e1e1e"/>
+<img src="https://img.shields.io/github/stars/josyrus/OpenCU?style=flat-square&color=1793D1&labelColor=1e1e1e"/>
+<img src="https://img.shields.io/github/last-commit/josyrus/OpenCU?style=flat-square&color=41CD52&labelColor=1e1e1e"/>
+
+</td>
+<td width="50%" valign="top">
+
+### 📡 [Verificador-de-lineas](https://github.com/Josyrus/Verificador-de-lineas-registradas/)
+Consulta las líneas registradas a tu CURP.
+
+<img src="https://img.shields.io/github/languages/top/josyrus/Verificador-de-lineas?style=flat-square&color=41CD52&labelColor=1e1e1e"/>
+<img src="https://img.shields.io/github/stars/josyrus/Verificador-de-lineas?style=flat-square&color=1793D1&labelColor=1e1e1e"/>
+<img src="https://img.shields.io/github/last-commit/josyrus/Verificador-de-lineas?style=flat-square&color=41CD52&labelColor=1e1e1e"/>
+
+</td>
+</tr>
+</table>
 
 ---
 
