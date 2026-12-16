@@ -76,8 +76,8 @@
 <a href="https://github.com/josyrus/GacetaCU">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=josyrus&repo=GacetaCU&bg_color=1e1e1e&title_color=41CD52&icon_color=1793D1&text_color=e6e6e6&border_color=41CD52"/>
 </a>
-<a href="https://github.com/josyrus/Verificador-de-lineas">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=josyrus&repo=Verificador-de-lineas&bg_color=1e1e1e&title_color=41CD52&icon_color=1793D1&text_color=e6e6e6&border_color=41CD52"/>
+<a href="https://github.com/Josyrus/Verificador-de-lineas-registradas">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=josyrus&repo=Verificador-de-lineas-registradas&bg_color=1e1e1e&title_color=41CD52&icon_color=1793D1&text_color=e6e6e6&border_color=41CD52"/>
 </a>
 
 </div>
