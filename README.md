@@ -94,7 +94,7 @@ App compañera de OpenPOS.
 App para la comunidad de Ciudad Universitaria.
 
 <img src="https://img.shields.io/github/languages/top/josyrus/OpenCU?style=flat-square&color=41CD52&labelColor=1e1e1e"/>
-<img src="https://img.shields.io/github/stars/josyrus/OpenCU?style=flat-square&color=1793D1&labelColor=1e1e1e"/>
+<img src="https://img.shields.io/github/stars/josyrus/OpenCU?style=flat-square&color=1793D1&labelColor=1e1e1e&v=2"/>
 <img src="https://img.shields.io/github/last-commit/josyrus/OpenCU?style=flat-square&color=41CD52&labelColor=1e1e1e"/>
 
 </td>
