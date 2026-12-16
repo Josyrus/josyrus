@@ -122,7 +122,7 @@ Consulta las líneas registradas a tu CURP.
 ## ▣ Racha
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=josyrus&background=1E1E1E&border=41CD52&ring=41CD52&fire=1793D1&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=41CD52&sideLabels=41CD52&dates=A0A0A0&stroke=41CD52&locale=es"/>
+  <img width="100%" src="https://streak-stats.demolab.com?user=josyrus&background=1E1E1E&border=41CD52&ring=41CD52&fire=1793D1&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=41CD52&sideLabels=41CD52&dates=A0A0A0&stroke=41CD52&locale=es"/>
 </div>
 
 ---
