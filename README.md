@@ -90,7 +90,7 @@ App compañera de OpenPOS.
 <tr>
 <td width="50%" valign="top">
 
-### 🏛️ [OpenCU](hhttps://github.com/Josyrus/GacetaCU)
+### 🏛️ [OpenCU]((https://github.com/Josyrus/OpenCU)
 App para la comunidad de Ciudad Universitaria.
 
 <img src="https://img.shields.io/github/languages/top/josyrus/OpenCU?style=flat-square&color=41CD52&labelColor=1e1e1e"/>
@@ -103,9 +103,9 @@ App para la comunidad de Ciudad Universitaria.
 ### 📡 [Verificador-de-lineas](https://github.com/Josyrus/Verificador-de-lineas-registradas/)
 Consulta las líneas registradas a tu CURP.
 
-<img src="https://img.shields.io/github/languages/top/josyrus/Verificador-de-lineas?style=flat-square&color=41CD52&labelColor=1e1e1e"/>
-<img src="https://img.shields.io/github/stars/josyrus/Verificador-de-lineas?style=flat-square&color=1793D1&labelColor=1e1e1e"/>
-<img src="https://img.shields.io/github/last-commit/josyrus/Verificador-de-lineas?style=flat-square&color=41CD52&labelColor=1e1e1e"/>
+<img src="https://img.shields.io/github/languages/top/josyrus/Verificador-de-lineas-registradas?style=flat-square&color=41CD52&labelColor=1e1e1e"/>
+<img src="https://img.shields.io/github/stars/josyrus/Verificador-de-lineas-registradas?style=flat-square&color=1793D1&labelColor=1e1e1e"/>
+<img src="https://img.shields.io/github/last-commit/josyrus/Verificador-de-lineas-registradas?style=flat-square&color=41CD52&labelColor=1e1e1e"/>
 
 </td>
 </tr>
